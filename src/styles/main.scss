@@ -1,14 +1,15 @@
 // Переменные, миксины, функции
-@import "helpers/variables";
-@import "helpers/mixins";
-@import "helpers/functions";
+@use "helpers/variables";
+@use "helpers/mixins";
+@use "helpers/functions";
 
 // CSS-файлы библиотек
-@import "vendor/libs";
+@use "vendor/libs";
 
 // Основное
-@import "base/fonts";
-@import "base/general";
+@use "base/fonts";
+@use "base/general";
 
 // БЭМ-блоки
-@import "../blocks/modules/modules";
+@use "../blocks/modules/modules";
+@use "../blocks/components/components";

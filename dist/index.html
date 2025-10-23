@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>gulp-pug-starter</title>
+    <meta name="theme-color" content="#fff">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <link rel="shortcut icon" href="img/favicons/favicon.ico" type="image/x-icon">
+    <link rel="icon" sizes="16x16" href="img/favicons/favicon-16x16.png" type="image/png">
+    <link rel="icon" sizes="32x32" href="img/favicons/favicon-32x32.png" type="image/png">
+    <link rel="apple-touch-icon-precomposed" href="img/favicons/apple-touch-icon-precomposed.png">
+    <link rel="apple-touch-icon" href="img/favicons/apple-touch-icon.png">
+    <link rel="apple-touch-icon" sizes="57x57" href="img/favicons/apple-touch-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="img/favicons/apple-touch-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="img/favicons/apple-touch-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="img/favicons/apple-touch-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="img/favicons/apple-touch-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="img/favicons/apple-touch-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="img/favicons/apple-touch-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="img/favicons/apple-touch-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="167x167" href="img/favicons/apple-touch-icon-167x167.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/favicons/apple-touch-icon-180x180.png">
+    <link rel="apple-touch-icon" sizes="1024x1024" href="img/favicons/apple-touch-icon-1024x1024.png">
+    <link rel="stylesheet" href="vendor/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./styles/main.css">
+  </head>
+  <body class="body">
+    <div class="page p-main">
+      <header class="page__header fixed">
+        <div class="container">
+          <!-- может иметь класс transparent в зависимости от страницы-->
+          <div class="header transparent">
+            <div class="header__left">
+              <div class="header__logo"><a href="/"><img src="./img/logo.svg" alt=""></a></div>
+              <div class="header__menu">
+                <!-- верхнее меню-->
+                <ul class="top-menu">
+                  <!-- has-decor если есть-->
+                  <li class="top-menu__item has-decor"><a class="top-menu__link" href="#"> Отраслевые решения </a>
+                    <ul class="top-menu__sub">
+                      <li class="top-menu__subitem"><a class="top-menu__sublink" href="#">Повышение объема переработки сырья и отборов</a></li>
+                      <li class="top-menu__subitem"><a class="top-menu__sublink" href="#">Повышение выхода и качества продукции</a></li>
+                      <li class="top-menu__subitem"><a class="top-menu__sublink" href="#">Снижение операционных и капитальных затрат</a></li>
+                      <li class="top-menu__subitem"><a class="top-menu__sublink" href="#">Оптимизация процесса. Повышение энергоэффективности</a></li>
+                      <li class="top-menu__subitem"><a class="top-menu__sublink" href="#">Замена существующего оборудования</a></li>
+                      <li class="top-menu__subitem"><a class="top-menu__sublink" href="#">Увеличение межремонтного пробега</a></li>
+                    </ul>
+                  </li>
+                  <li class="top-menu__item has-decor"><a class="top-menu__link" href="#"> Продукция </a>
+                    <ul class="top-menu__sub">
+                      <li class="top-menu__subitem"><a class="top-menu__sublink" href="#">Продукция1</a></li>
+                      <li class="top-menu__subitem"><a class="top-menu__sublink" href="#">Продукция2</a></li>
+                    </ul>
+                  </li>
+                  <li class="top-menu__item has-decor"><a class="top-menu__link" href="#"> Услуги </a>
+                    <ul class="top-menu__sub">
+                      <li class="top-menu__subitem"><a class="top-menu__sublink" href="#">Услуги 1</a></li>
+                    </ul>
+                  </li>
+                  <li class="top-menu__item"><a class="top-menu__link" href="#"> Вебинары </a></li>
+                </ul>
+                <!-- /верхнее меню-->
+              </div>
+            </div>
+            <div class="header__right">
+              <div class="header__search">
+                <!-- поиск в шапке-->
+                <div class="header-search">
+                  <div class="header-search__opener js-header-search__opener"><img src="img/search.svg" alt=""></div>
+                  <form class="header-search__form js-header-search__form" action="">
+                    <div class="header-search__cross js-header-search__cross"><img src="img/x-close.svg" alt=""></div>
+                    <input type="text">
+                  </form>
+                </div>
+                <!-- /поиск в шапке-->
+              </div><a class="header__phone" href="tel:+74967760600">+7 (4967) 76 06 00</a><a class="header__phone-mobile" href="tel:+74967760600"><img src="./img/phone.svg" alt=""></a>
+              <div class="header__lang">
+                <!-- смена языка-->
+                <div class="lang">
+                  <div class="lang__active js-lang__active">En</div>
+                  <ul class="lang__list">
+                    <li><a href="#">English</a></li>
+                    <li><a href="#">Русский</a></li>
+                  </ul>
+                </div>
+                <!-- /смена языка-->
+              </div>
+              <div class="header__profile"><a class="mini-profile" href="#"><img class="mini-profile__icon" src="./img/user.svg" alt=""><span>Войти</span></a></div>
+              <div class="header__big-menu">
+                <div class="big-menu-opener js-big-menu-opener"><span></span><span></span><span></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- основное меню-->
+        <div class="big-menu js-big-menu">
+          <div class="container">
+            <div class="big-menu__inside">
+              <div class="big-menu__top">
+                <div class="big-menu__blocks">
+                  <div class="big-menu__block">
+                    <div class="big-menu__title js-big-menu__title">Отраслевые решения</div>
+                    <ul class="big-menu__items">
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Повышение объема переработки сырья и отборов</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Повышение выхода и качества продукции</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Снижение операционных и капитальных затрат</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Оптимизация процесса. Повышение энергоэффективности</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Замена существующего оборудования</a></li>
+                    </ul>
+                  </div>
+                  <div class="big-menu__block">
+                    <div class="big-menu__title js-big-menu__title">Продукция</div>
+                    <ul class="big-menu__items">
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Внутренние устройства колонных аппаратов</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Внутренние устройства сепараторов</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Внутренние устройства реакторов</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Статические смесители</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#"> Теплообменники </a></li>
+                    </ul>
+                  </div>
+                  <div class="big-menu__block">
+                    <div class="big-menu__title js-big-menu__title">Услуги и сервисы</div>
+                    <ul class="big-menu__items">
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Предпроектные работы и ТЭО</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Технологические и гидравлические расчёты</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#">Разработка конструкторской документации</a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#"> Шеф-монтаж </a></li>
+                      <li class="big-menu__item"><a class="big-menu__link" href="#"> Монтаж </a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="big-menu__btn btn btn-white btn-arr">Оставить заявку</div>
+              </div>
+              <div class="big-menu__bottom">
+                <ul class="big-menu__menu">
+                  <li><a href="#">О компании</a></li>
+                  <li><a href="#">Карьера</a></li>
+                  <li><a href="#">Новости</a></li>
+                  <li><a href="#">Поставщикам</a></li>
+                  <li><a href="#">Live видео</a></li>
+                  <li><a href="#">Контакты</a></li>
+                  <li><a href="#"><img src="./img/user.svg" alt="">Личный кабинет</a></li>
+                </ul>
+                <div class="big-menu__bottom-line"><a href="tel:+74967760600">+7 (4967) 76 06 00</a><a href="mailto:inbox@spliteks.ru">inbox@spliteks.ru</a></div>
+                <div class="big-menu__lang">
+                  <!-- смена языка-->
+                  <div class="lang">
+                    <div class="lang__active js-lang__active">En</div>
+                    <ul class="lang__list">
+                      <li><a href="">English</a></li>
+                      <li><a href="">Русский</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div class="page__body p-main">
+        <div class="container-big">
+          <div class="main-banner">
+            <video class="main-banner__video" muted="" playsinline="" loop="" autoplay="">
+              <source type="video/mp4" src="./video/video.mp4">Your browser does not support the video tag.
+            </video>
+            <div class="main-banner__content">
+              <div class="container">
+                <div class="main-banner__inside"><a class="btn btn-white btn-arr main-banner__btn" href="#">Подробнее</a>
+                  <div class="main-banner__text">
+                    Высококачественное современное технологическое оборудование
+                      для оптимизации массообменных, теплообменных процессов и
+                      энергосбережению
+                  </div>
+                  <div class="main-banner__play js-main-banner__play">Видео о нас</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- О компании-->
+        <div class="container-big">
+          <div class="about">
+            <div class="container">
+              <div class="about__top">
+                <h2>О компании</h2>
+                <div class="about__text">
+                  <div class="about__txt">
+                    ООО «Сплитекс» является российской производственной
+                      компанией, предлагающей высококачественное современное
+                      технологическое оборудование для оптимизации массообменных,
+                      теплообменных процессов и энергосбережению
+                  </div>
+                  <div class="about__info">
+                    Компания «Сплитекс» является прямым и единственным
+                      наследником ООО «Зульцер Хемтех» и полностью сохранила все
+                      знания, компетенции, опыт, кадры, отношения с клиентами,
+                      расчетные и проектные ресурсы, производственные возможности,
+                      накопленные за время работы Sulzer в России с 1990 года.
+                  </div>
+                </div>
+              </div>
+              <div class="about__bottom"><a class="btn btn-white btn-arr about__btn" href="#">Подробнее</a>
+                <div class="about__slider-wrap">
+                  <div class="about__slider js-about__slider">
+                    <div class="about__slider-wrapper">
+                      <div class="about__slide">
+                        <div class="about__val">2 500 +</div>
+                        <div class="about__name">работающих колонн и сепараторов</div>
+                      </div>
+                      <div class="about__slide">
+                        <div class="about__val">30 +</div>
+                        <div class="about__name">лет на рынке России и СНГ</div>
+                      </div>
+                      <div class="about__slide">
+                        <div class="about__val">2 500 +</div>
+                        <div class="about__name">работающих колонн и сепараторов</div>
+                      </div>
+                      <div class="about__slide">
+                        <div class="about__val">30 +</div>
+                        <div class="about__name">лет на рынке России и СНГ</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <h1>qweqwe</h1>
+      </div>
+    </div>
+    <script src="./vendor/js/swiper-bundle.min.js"></script>
+    <script src="./vendor/js/gsap.min.js"></script>
+    <script src="./vendor/js/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

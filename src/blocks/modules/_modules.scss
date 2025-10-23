@@ -1,2 +1,4 @@
-@import "header/header";
-@import "footer/footer";
+@use "header/header";
+@use "welcome/welcome";
+@use "about/about";
+@use "footer/footer";

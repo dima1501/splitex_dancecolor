@@ -1,0 +1,176 @@
+header(class="page__header fixed")
+    .container
+        // может иметь класс transparent в зависимости от страницы
+        .header.transparent
+            div(class="header__left")
+                div(class="header__logo")
+                    a(href="/")
+                        img(src="./img/logo.svg", alt="")
+                div(class="header__menu")
+                    // верхнее меню
+                    ul.top-menu
+                        // has-decor если есть
+                        li(class="top-menu__item has-decor")
+                            a(href="#", class="top-menu__link")  Отраслевые решения 
+                            ul(class="top-menu__sub")
+                                li(class="top-menu__subitem")
+                                    a(href="#", class="top-menu__sublink")
+                                        | Повышение объема переработки сырья и отборов
+                                li(class="top-menu__subitem")
+                                    a(href="#", class="top-menu__sublink")
+                                        | Повышение выхода и качества продукции
+                                li(class="top-menu__subitem")
+                                    a(href="#", class="top-menu__sublink")
+                                        | Снижение операционных и капитальных затрат
+                                li(class="top-menu__subitem")
+                                    a(href="#", class="top-menu__sublink")
+                                        | Оптимизация процесса. Повышение энергоэффективности
+                                li(class="top-menu__subitem")
+                                    a(href="#", class="top-menu__sublink")
+                                        | Замена существующего оборудования
+                                li(class="top-menu__subitem")
+                                    a(href="#", class="top-menu__sublink")
+                                        | Увеличение межремонтного пробега
+                        li(class="top-menu__item has-decor")
+                            a(href="#", class="top-menu__link")  Продукция 
+                            ul(class="top-menu__sub")
+                                li(class="top-menu__subitem")
+                                    a(href="#", class="top-menu__sublink")
+                                        | Продукция1
+                                li(class="top-menu__subitem")
+                                    a(href="#", class="top-menu__sublink")
+                                        | Продукция2
+                        li(class="top-menu__item has-decor")
+                            a(href="#", class="top-menu__link")  Услуги 
+                            ul(class="top-menu__sub")
+                                li(class="top-menu__subitem")
+                                    a(href="#", class="top-menu__sublink")
+                                        | Услуги 1
+                        li(class="top-menu__item")
+                            a(href="#", class="top-menu__link")  Вебинары 
+                    // /верхнее меню
+            div(class="header__right")
+                div(class="header__search")
+                    // поиск в шапке
+                    .header-search
+                        div(class="header-search__opener js-header-search__opener")
+                            img(src="img/search.svg", alt="")
+                        form(action="", class="header-search__form js-header-search__form")
+                            div(class="header-search__cross js-header-search__cross")
+                                img(src="img/x-close.svg", alt="")
+                            input(type="text")
+                    // /поиск в шапке
+                a(href="tel:+74967760600", class="header__phone") +7 (4967) 76 06 00
+                a(href="tel:+74967760600", class="header__phone-mobile")
+                    img(src="./img/phone.svg", alt="")
+                div(class="header__lang")
+                    // смена языка
+                    .lang
+                        div(class="lang__active js-lang__active") En
+                        ul(class="lang__list")
+                            li
+                                a(href="#") English
+                            li
+                                a(href="#") Русский
+                    // /смена языка
+                div(class="header__profile")
+                    a.mini-profile(href="#")
+                        img(class="mini-profile__icon", src="./img/user.svg", alt="")
+                        span Войти
+                div(class="header__big-menu")
+                    .big-menu-opener.js-big-menu-opener
+                        span
+                        span
+                        span
+    // основное меню
+    .big-menu.js-big-menu
+        .container
+            div(class="big-menu__inside")
+                div(class="big-menu__top")
+                    div(class="big-menu__blocks")
+                        div(class="big-menu__block")
+                            div(class="big-menu__title js-big-menu__title")
+                                | Отраслевые решения
+                            ul(class="big-menu__items")
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Повышение объема переработки сырья и отборов
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Повышение выхода и качества продукции
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Снижение операционных и капитальных затрат
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Оптимизация процесса. Повышение энергоэффективности
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Замена существующего оборудования
+                        div(class="big-menu__block")
+                            div(class="big-menu__title js-big-menu__title")
+                                | Продукция
+                            ul(class="big-menu__items")
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Внутренние устройства колонных аппаратов
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Внутренние устройства сепараторов
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Внутренние устройства реакторов
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Статические смесители
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")  Теплообменники 
+                        div(class="big-menu__block")
+                            div(class="big-menu__title js-big-menu__title")
+                                | Услуги и сервисы
+                            ul(class="big-menu__items")
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Предпроектные работы и ТЭО
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Технологические и гидравлические расчёты
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")
+                                        | Разработка конструкторской документации
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")  Шеф-монтаж 
+                                li(class="big-menu__item")
+                                    a(href="#", class="big-menu__link")  Монтаж 
+                    div(class="big-menu__btn btn btn-white btn-arr")
+                        | Оставить заявку
+                div(class="big-menu__bottom")
+                    ul(class="big-menu__menu")
+                        li
+                            a(href="#") О компании
+                        li
+                            a(href="#") Карьера
+                        li
+                            a(href="#") Новости
+                        li
+                            a(href="#") Поставщикам
+                        li
+                            a(href="#") Live видео
+                        li
+                            a(href="#") Контакты
+                        li
+                            a(href="#")
+                                img(src="./img/user.svg", alt="")
+                                | Личный кабинет
+                    div(class="big-menu__bottom-line")
+                        a(href="tel:+74967760600") +7 (4967) 76 06 00
+                        a(href="mailto:inbox@spliteks.ru") inbox@spliteks.ru
+                    div(class="big-menu__lang")
+                        // смена языка
+                        .lang
+                            div(class="lang__active js-lang__active") En
+                            ul(class="lang__list")
+                                li
+                                    a(href="") English
+                                li
+                                    a(href="") Русский

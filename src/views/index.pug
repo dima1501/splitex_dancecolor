@@ -4,10 +4,18 @@ include helpers/mixins
 block variables
 	- const title = "gulp-pug-starter"
 
+block head
+	link(rel="stylesheet", href="vendor/css/swiper-bundle.min.css")
+
 block content
 	include ../blocks/modules/header/header
-	include ../blocks/modules/footer/footer
+	.page__body.p-main
+		include ../blocks/modules/welcome/welcome
+		include ../blocks/modules/about/about
+		h1 qweqwe
 
 block scripts
-	script(src="js/vendor.js")
+	script(src="./vendor/js/swiper-bundle.min.js")
+	script(src="./vendor/js/gsap.min.js")
+	script(src="./vendor/js/ScrollTrigger.min.js")
 	script(src="js/main.js")

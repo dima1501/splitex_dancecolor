@@ -1,0 +1,135 @@
+
+
+.btn {
+  padding: 12px 30px;
+  box-sizing: border-box;
+  display: inline-flex;
+  border: 1px solid #E4EAF0;
+  ;
+  border-radius: 6px;
+  width: max-content;
+  font-weight: 500;
+  color: #003DA5;
+  outline: none;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+  font-size: inherit;
+}
+
+.btn:hover {
+  border: 1px solid #fff solid #003DA5;
+  background: #003DA5;
+  color: #fff;
+}
+
+.btn-white {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  ;
+  color: #fff;
+}
+
+.btn-white:hover {
+  border: 1px solid #fff;
+  background: #fff;
+  color: #003DA5;
+}
+
+.btn-arr::after {
+  content: '';
+  margin: -12px -30px -12px 30px;
+  display: block;
+  width: 60px;
+  border-left: 1px solid #E4EAF0;
+  ;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-image: url('data:image/svg+xml;utf8,<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.33203 10H16.6654M16.6654 10L11.6654 5M16.6654 10L11.6654 15" stroke="%23003DA5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+}
+
+.btn-arr:hover::after {
+  border-left: 1px solid #fff;
+  background-image: url('data:image/svg+xml;utf8,<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.33203 10H16.6654M16.6654 10L11.6654 5M16.6654 10L11.6654 15" stroke="%23FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+}
+
+.btn-white.btn-arr::after {
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  ;
+  background-image: url('data:image/svg+xml;utf8,<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.33203 10H16.6654M16.6654 10L11.6654 5M16.6654 10L11.6654 15" stroke="%23FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+}
+
+.btn-white.btn-arr:hover::after {
+  border-left: 1px solid #fff solid #003DA5;
+  background-image: url('data:image/svg+xml;utf8,<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.33203 10H16.6654M16.6654 10L11.6654 5M16.6654 10L11.6654 15" stroke="%23003DA5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+}
+
+.btn-arr-el {
+  padding: 0;
+  border: none;
+  display: flex;
+  align-items: center;
+}
+
+.btn-arr-el:hover {
+  background: none;
+  border: none;
+  color: #003DA5;
+}
+
+.btn-arr-el::after {
+  margin: 0 0 0 20px;
+  width: 60px;
+  height: 60px;
+  border: 1px solid #E4EAF0;
+  ;
+  border-radius: 6px;
+}
+
+.btn-arr-el:hover::after {
+  border: 1px solid #fff solid #003DA5;
+  background-color: #003DA5;
+  background-image: url('data:image/svg+xml;utf8,<svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3.33203 10H16.6654M16.6654 10L11.6654 5M16.6654 10L11.6654 15" stroke="%23ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+}
+
+@media (max-width: 1200px) {
+  .btn {
+    padding: 12px 30px;
+  }
+
+  .btn-arr::after {
+    content: '';
+    margin: -12px -30px -12px 30px;
+    width: 50px;
+  }
+
+  .btn-arr-el::after {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .btn-arr-el::after {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+@media (max-width: 600px) {
+  .btn {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    padding: 12px 80px 12px 30px;
+    position: relative;
+  }
+
+  .btn-arr::after {
+    margin: 0;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+  }
+}
+
