@@ -6,6 +6,7 @@
   height: 100vh !important;
   display: flex;
   align-items: center;
+  will-change: transform;
 
   &__slide {
     width: 670px;
@@ -66,6 +67,7 @@
 
   &__slider {
     overflow: visible;
+    will-change: transform;
 
     &-wrapper {
         display: flex;
